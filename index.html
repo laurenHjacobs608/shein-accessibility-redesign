@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Women's Clothing | Accessible Shopping</title>
+
+    <meta name="description" content="Browse women's clothing in an accessible shopping experience.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="header-main">
+
+            <a href="#" class="logo" aria-label="SHEIN Home">SHEIN</a>
+
+            <form class="search-form" id="search-form" role="search">
+                <label for="site-search" class="visually-hidden">
+                    Search women's clothing
+                </label>
+
+                <input
+                    type="search"
+                    id="site-search"
+                    placeholder="Search for clothing..."
+                >
+
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="header-links">
+                <a href="#products">Account</a>
+                <a href="#products">
+                    Shopping bag (<span id="bag-count">0</span>)
+                </a>
+            </div>
+
+        </div>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <a href="#products">New In</a>
+            <a href="#products">Women</a>
+            <a href="#products">Curve</a>
+            <a href="#products">Men</a>
+            <a href="#products">Shoes</a>
+            <a href="#products">Accessories</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <div class="breadcrumb">
+            Home / Women / Clothing
+        </div>
+
+        <section class="page-intro">
+            <h1>Women's Clothing</h1>
+            <p>Find your next favorite outfit.</p>
+        </section>
+
+
+        <!-- SHOPPING LAYOUT -->
+        <div class="shopping-layout">
+
+
+            <!-- FILTER SIDEBAR -->
+            <aside class="filter-sidebar" aria-label="Product filters">
+
+                <div class="filter-heading">
+                    <h2>Filter Products</h2>
+                </div>
+
+
+                <!-- CATEGORY FILTER -->
+                <fieldset class="filter-group">
+                    <legend>Category</legend>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Dresses">
+                        <span>Dresses</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Tops & Blouses">
+                        <span>Tops & Blouses</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Bottoms">
+                        <span>Bottoms</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Sweaters & Hoodies">
+                        <span>Sweaters & Hoodies</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Outerwear">
+                        <span>Outerwear</span>
+                    </label>
+
+                </fieldset>
+
+
+                <!-- SIZE FILTER -->
+                <fieldset class="filter-group">
+                    <legend>Size</legend>
+
+                    <label>
+                        <input type="checkbox" name="size" value="S">
+                        <span>S</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="size" value="M">
+                        <span>M</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="size" value="L">
+                        <span>L</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="size" value="XL">
+                        <span>XL</span>
+                    </label>
+
+                </fieldset>
+
+
+                <!-- COLOR FILTER -->
+                <fieldset class="filter-group">
+                    <legend>Color</legend>
+
+                    <label>
+                        <input type="checkbox" name="color" value="Beige">
+                        <span>Beige</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="color" value="Blue">
+                        <span>Blue</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="color" value="Burgundy">
+                        <span>Burgundy</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="color" value="Brown">
+                        <span>Brown</span>
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="color" value="Multicolor">
+                        <span>Multicolor</span>
+                    </label>
+
+                </fieldset>
+
+
+                <button type="button" class="clear-filters" id="clear-filters">
+                    Clear All Filters
+                </button>
+
+            </aside>
+
+
+
+            <!-- PRODUCT SECTION -->
+            <section class="products-section" id="products">
+
+                <div class="products-header">
+
+                    <div>
+                        <h2>Shop All Clothing</h2>
+
+                        <p id="product-count" aria-live="polite">
+                            Showing 8 of 8 products
+                        </p>
+                    </div>
+
+                    <div class="sort-container">
+
+                        <label for="sort-products">Sort by:</label>
+
+                        <select id="sort-products">
+                            <option value="recommended">Recommended</option>
+                            <option value="low-high">Price: Low to High</option>
+                            <option value="high-low">Price: High to Low</option>
+                            <option value="name">Name</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTS GENERATED WITH JAVASCRIPT -->
+                <div class="product-grid" id="product-grid">
+                </div>
+
+                <p id="no-results" hidden>
+                    No products match your filters. Try changing your selections.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Accessible Shopping Experience | Women's Clothing</p>
+    </footer>
+
+</body>
+</html>
